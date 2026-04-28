@@ -1,0 +1,12 @@
+# Web Framework for our Vulnerable API & Dashboard
+flask==3.0.2
+
+# The "Engine" for sending HTTP requests
+requests==2.31.0
+
+# Helpful for structural JSON comparisons (Heuristic Engine)
+deepdiff==6.7.1
+
+# For LLM integration later (Phase 2)
+openai==1.12.0
+python-dotenv==1.0.1
